@@ -231,7 +231,7 @@ Curso: Sistemas de Informação
 
 Disciplina: Computação Gráfica
 
-Professor: *(adicione o nome do professor, se desejar)*
+Professor: *BIANCHI SERIQUE MEIGUINS*
 
 ---
 
