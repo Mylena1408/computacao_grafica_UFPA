@@ -1,3 +1,16 @@
+# Trabalho Prático - Computação Gráfica
+
+Aluno: Mylena dos Reis Sobral
+
+Disciplina: Computação Gráfica
+
+UFPA - Sistemas de Informação
+
+Professor:
+- Dr. Bianchi Serique Meiguins
+- Dr. Carlos Gustavo Resque
+
+Semestre 2026.2
 # computacao_grafica_UFPA
 Destinado a estudo de elementos da computacao gráfica
 
@@ -64,7 +77,7 @@ Projeto/
 
 ---
 
-# Requisitos
+Requisitos
 
 Antes de executar o projeto é necessário possuir:
 
@@ -73,9 +86,9 @@ Antes de executar o projeto é necessário possuir:
 
 ---
 
-# Instalação
+ Instalação
 
-## 1. Clone o repositório
+ 1. Clone o repositório
 
 ```bash
 git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
